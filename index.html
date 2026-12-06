@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsSend: download para Windows</title>
+<meta name="description" content="WhatsSend: envios, listas, agendamento, lembretes e agenda de retornos para WhatsApp, instalado no seu computador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  /* Layout: coluna única de leitura, com o download no topo e as instruções em passos numerados. */
+  --bg: #F1F5F3; --surface: #FFFFFF; --ink: #12211E; --muted: #586A66; --line: #D9E3E0;
+  --accent: #0C6B58; --accent-ink: #FFFFFF; --accent-soft: #DCEFE9; --warn: #8A5606; --warn-soft: #FBEFD3;
+  --font-display: "Bricolage Grotesque", "Figtree", system-ui, sans-serif;
+  --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg: #0E1615; --surface: #162120; --ink: #E7EFEC; --muted: #93A7A2; --line: #273633;
+    --accent: #52C4A9; --accent-ink: #06231D; --accent-soft: #15332D; --warn: #E3B04B; --warn-soft: #3A2E12; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 var(--font-body); -webkit-font-smoothing: antialiased; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; display: flex; flex-direction: column; gap: 22px; }
+h1, h2 { font-family: var(--font-display); margin: 0; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(30px, 6vw, 44px); letter-spacing: -0.02em; }
+h2 { font-size: 20px; }
+p { margin: 0; }
+a { color: var(--accent); }
+.brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 20px; }
+.mark { display: inline-flex; align-items: flex-end; gap: 3px; height: 22px; }
+.mark i { width: 5px; border-radius: 3px; background: var(--accent); }
+.mark i:nth-child(1) { height: 9px; } .mark i:nth-child(2) { height: 22px; } .mark i:nth-child(3) { height: 14px; }
+.lead { font-size: 18px; color: var(--muted); max-width: 60ch; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+.dl { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; }
+.btn { display: inline-flex; align-items: center; background: var(--accent); color: var(--accent-ink); font-weight: 700; font-size: 17px; padding: 13px 24px; border-radius: 11px; text-decoration: none; }
+.btn:hover { filter: brightness(1.08); }
+.btn:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+.meta { color: var(--muted); font-size: 14px; }
+ul, ol { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px 22px; padding: 0; list-style: none; }
+.grid li { padding-left: 14px; border-left: 3px solid var(--accent-soft); }
+.warn { background: var(--warn-soft); border-color: transparent; }
+.warn h2, .warn { color: var(--warn); }
+footer { color: var(--muted); font-size: 13.5px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>WhatsSend</div>
+  <h1>Mensagens de WhatsApp organizadas, no ritmo certo</h1>
+  <p class="lead">Envios individuais, para listas e para grupos, com agendamento, lembretes de quem espera resposta e agenda de retornos. Roda no seu computador, com o seu próprio número.</p>
+
+  <div class="card">
+    <div class="dl">
+      <a class="btn" href="whatssend.zip" download>Baixar para Windows</a>
+      <span class="meta">Versão 0.5 · arquivo .zip de 1,1 MB · Windows 10 ou 11</span>
+    </div>
+    <p class="meta">Na primeira abertura o programa baixa os componentes que faltam. É preciso internet e leva alguns minutos.</p>
+  </div>
+
+  <div class="card">
+    <h2>O que ele faz</h2>
+    <ul class="grid">
+      <li>Envia para uma pessoa, para as suas listas, em massa ou para os grupos da conta</li>
+      <li>Agenda mensagens para a data e a hora que você escolher</li>
+      <li>Controla o ritmo: intervalos, pausas, limite por hora e por dia</li>
+      <li>Importa contatos de Excel, CSV, PDF ou da agenda do WhatsApp</li>
+      <li>Envia imagem com o texto como legenda</li>
+      <li>Guarda o histórico das mensagens trocadas com cada cliente</li>
+      <li>Mostra quem não respondeu e quem está esperando a sua resposta</li>
+      <li>Agenda retornos com a mensagem pronta para sair sozinha</li>
+      <li>Bloqueia sozinho quem responde SAIR</li>
+      <li>Continua enviando em segundo plano, com o navegador fechado</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Como instalar</h2>
+    <ol>
+      <li>Baixe o arquivo e descompacte em um local fixo, por exemplo Documentos.</li>
+      <li>Abra a pasta WhatsSend e dê dois cliques em <strong>WhatsSend.bat</strong>.</li>
+      <li>Se o Windows mostrar o aviso "O Windows protegeu o computador", clique em <strong>Mais informações</strong> e em <strong>Executar assim mesmo</strong>.</li>
+      <li>Aguarde a instalação. A janela fecha sozinha e o navegador abre o WhatsSend.</li>
+      <li>Na tela Conexão, clique em Conectar WhatsApp e leia o QR code com o celular, em Dispositivos conectados.</li>
+    </ol>
+    <p class="meta">Para encerrar, use o botão Encerrar na tela Conexão ou o arquivo Encerrar WhatsSend.bat. O arquivo LEIA-ME.txt, dentro da pasta, traz os detalhes.</p>
+  </div>
+
+  <div class="card warn">
+    <h2>Leia antes de usar</h2>
+    <ul>
+      <li>O WhatsSend se conecta por QR code, como um aparelho conectado. Essa forma de automação fica fora dos termos de uso do WhatsApp e o número pode ser banido, mesmo com envio lento.</li>
+      <li>Comece com um número secundário e mantenha o ritmo conservador e o aquecimento, que já vêm ligados.</li>
+      <li>Envie somente a clientes e a pessoas que autorizaram o contato. Respeite a LGPD e os pedidos de saída.</li>
+      <li>O uso é de responsabilidade de quem instala. O programa é fornecido como está, sem garantia.</li>
+    </ul>
+  </div>
+
+  <footer>WhatsSend é um projeto independente. Não tem vínculo com o WhatsApp nem com a Meta, e não é patrocinado ou endossado por elas. Os dados ficam somente no computador de quem instala.</footer>
+</main>
+</body>
+</html>
